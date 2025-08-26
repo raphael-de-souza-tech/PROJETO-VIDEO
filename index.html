@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/assets/styles.css">
+    <title>Video Project</title>
+</head>
+<body>
+    <!-- 🟢 preloader 🟢 -->
+    <div class="preloader">
+        <img src="./src/assets/preloader.gif" alt="preloader" class="preloader__item">
+    </div>
+    <!-- 🔴🔴 -->
+    <!-- 🟢header🟢 -->
+    <header>
+        <video muted autoplay loop class="video-container">
+            <source src="./src/assets/astronaut.mp4" type="video/mp4"/>
+        </video>
+        <h1>video project</h1>
+    </header>
+    
+    <button class="switch-btn">
+        <span>
+        play
+        </span>
+        <span>
+        pause
+        </span>
+        <span class="switch"></span>
+    </button>
+    </header>
+    <script src="./src/assets/app.js"></script>
+</body>
+</html>
